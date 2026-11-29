@@ -6,7 +6,7 @@ My name is **Svyatoslav**, I develop games in **C++**.
 
 ## 📖 About Me
 
- I love creating complex game projects in C++ in my "own" game engine(self-wrote graphical shell in OpenGL(fixed/programable pipeline), logger, GUI...).
+ I love creating complex game projects in C++ in my ["own"](https://github.com/svb505/CustomGameTech) game engine(self-wrote graphical shell in OpenGL(fixed/programable pipeline), logger, GUI...).
 
  I'm constantly learning new technologies and development approaches.
 
