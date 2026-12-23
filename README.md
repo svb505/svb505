@@ -69,7 +69,7 @@ I'm continuously expanding my knowledge and working towards becoming a professio
 * 📧 Email: `bulyginsvatoslav018@gmail.com`
 
 ---
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,py,kali,windows,git,qt,sqlite,visualstudio, arduino&perline=5)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,py,kali,windows,git,qt,sqlite,visualstudio,arduino&perline=5)](https://skillicons.dev)
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=svb505&layout=compact&theme=tokyonight)
 ---
 
